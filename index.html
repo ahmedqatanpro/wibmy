@@ -13,22 +13,18 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
-            --bg: #f8fcff;
-            --bg-secondary: #e9f2fa;
-            --muted: #6c7a89;
-            --accent: #4facfe;
-            --accent-2: #00f2fe;
-            --accent-glow: rgba(79, 172, 254, 0.2);
-            --text: #2d3748;
-            --dark-glass: rgba(255, 255, 255, 0.7);
-            --border: rgba(0, 0, 0, 0.08);
+            --bg: #0b0f14;
+            --bg-secondary: #0f1720;
+            --muted: #9aa4b2;
+            --accent: #4fd1c5;
+            --accent-2: #34d399;
+            --accent-glow: rgba(79, 209, 197, 0.4);
+            --text: #e6eef6;
+            --dark-glass: rgba(15, 23, 32, 0.7);
+            --border: rgba(255, 255, 255, 0.08);
             --nav-height: 70px;
-            --panel: rgba(255, 255, 255, 0.9);
+            --panel: rgba(30, 41, 59, 0.9);
             --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.05);
-            --shadow-md: 0 10px 15px rgba(0, 0, 0, 0.08);
-            --shadow-lg: 0 20px 25px rgba(0, 0, 0, 0.1);
-            --shadow-xl: 0 25px 50px rgba(0, 0, 0, 0.15);
         }
 
         * {
@@ -43,7 +39,7 @@
         }
 
         body {
-            background: linear-gradient(135deg, #e0f7ff 0%, #f8fcff 100%);
+            background: linear-gradient(135deg, #071017 0%, #0b0f14 100%);
             color: var(--text);
             font-family: 'Inter', system-ui, sans-serif;
             line-height: 1.6;
@@ -66,7 +62,7 @@
             position: absolute;
             border-radius: 50%;
             background: linear-gradient(135deg, var(--accent), var(--accent-2));
-            opacity: 0.1;
+            opacity: 0.15;
         }
 
         .shape-1 {
@@ -111,13 +107,13 @@
 
         .hero-badge {
             display: inline-block;
-            background: rgba(79, 172, 254, 0.15);
+            background: rgba(79, 209, 197, 0.15);
             color: var(--accent);
             padding: 0.5rem 1.5rem;
             border-radius: 50px;
             font-weight: 600;
             margin-bottom: 1.5rem;
-            border: 1px solid rgba(79, 172, 254, 0.3);
+            border: 1px solid rgba(79, 209, 197, 0.3);
             animation: pulse 3s infinite;
         }
 
@@ -136,7 +132,7 @@
         .hero-subtitle {
             font-size: 1.8rem;
             margin-bottom: 2rem;
-            color: var(--text);
+            color: var(--muted);
             display: flex;
             align-items: center;
             gap: 0.5rem;
@@ -199,25 +195,23 @@
         .btn-primary {
             background: linear-gradient(135deg, var(--accent), var(--accent-2));
             color: #031815;
-            box-shadow: var(--shadow-md);
+            box-shadow: 0 10px 25px rgba(79, 209, 197, 0.3);
         }
 
         .btn-primary:hover {
             transform: translateY(-5px);
-            box-shadow: var(--shadow-lg);
+            box-shadow: 0 15px 35px rgba(79, 209, 197, 0.4);
         }
 
         .btn-secondary {
-            background: rgba(255, 255, 255, 0.8);
+            background: rgba(255, 255, 255, 0.05);
             color: var(--text);
             border: 1px solid var(--border);
-            box-shadow: var(--shadow-sm);
         }
 
         .btn-secondary:hover {
-            background: white;
+            background: rgba(255, 255, 255, 0.1);
             transform: translateY(-5px);
-            box-shadow: var(--shadow-md);
         }
 
         .hero-social {
@@ -230,7 +224,7 @@
             width: 50px;
             height: 50px;
             border-radius: 50%;
-            background: rgba(255, 255, 255, 0.8);
+            background: rgba(255, 255, 255, 0.05);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -242,9 +236,9 @@
 
         .social-icon:hover {
             background: var(--accent);
-            color: white;
+            color: #000;
             transform: translateY(-5px) scale(1.1);
-            box-shadow: var(--shadow-md);
+            box-shadow: 0 10px 25px rgba(79, 209, 197, 0.3);
         }
 
         .hero-image {
@@ -259,13 +253,13 @@
             width: 400px;
             height: 400px;
             border-radius: 50%;
-            background: linear-gradient(135deg, var(--bg-secondary), #e0f2fa);
+            background: linear-gradient(135deg, var(--bg-secondary), #151e2b);
             display: flex;
             align-items: center;
             justify-content: center;
             position: relative;
             overflow: hidden;
-            box-shadow: var(--shadow-md);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
             transition: var(--transition);
         }
 
@@ -278,7 +272,7 @@
             width: 380px;
             height: 380px;
             border-radius: 50%;
-            background: radial-gradient(circle, rgba(79, 172, 254, 0.1) 0%, transparent 70%);
+            background: radial-gradient(circle, rgba(79, 209, 197, 0.2) 0%, transparent 70%);
             z-index: 0;
         }
 
@@ -309,7 +303,7 @@
             gap: 1rem;
             border: 1px solid var(--border);
             z-index: 3;
-            box-shadow: var(--shadow-md);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
             animation: float 4s infinite ease-in-out;
         }
 
@@ -361,17 +355,16 @@
             height: 30px;
             border: 2px solid var(--accent);
             border-radius: 50%;
-            box-shadow: 0 0 0 4px rgba(79, 172, 254, 0.3);
+            box-shadow: 0 0 0 4px rgba(79, 209, 197, 0.3);
         }
 
         /* About Section */
         .about-section {
-            background: rgba(255, 255, 255, 0.8);
+            background: rgba(15, 23, 32, 0.3);
             backdrop-filter: blur(10px);
             border-radius: 30px;
             padding: 4rem 3rem;
             margin: 4rem 0;
-            box-shadow: var(--shadow-md);
         }
 
         .about-content {
@@ -394,20 +387,18 @@
         }
 
         .stat-card {
-            background: rgba(255, 255, 255, 0.9);
+            background: rgba(255, 255, 255, 0.03);
             border-radius: 20px;
             padding: 2rem;
             text-align: center;
             transition: var(--transition);
             border: 1px solid var(--border);
-            box-shadow: var(--shadow-sm);
         }
 
         .stat-card:hover {
             transform: translateY(-10px);
             border-color: var(--accent);
-            background: rgba(79, 172, 254, 0.05);
-            box-shadow: var(--shadow-md);
+            background: rgba(79, 209, 197, 0.05);
         }
 
         .stat-number {
@@ -436,7 +427,7 @@
         }
 
         .skill-card {
-            background: white;
+            background: rgba(255, 255, 255, 0.02);
             border-radius: 25px;
             padding: 3rem;
             text-align: center;
@@ -444,19 +435,18 @@
             border: 1px solid var(--border);
             position: relative;
             overflow: hidden;
-            box-shadow: var(--shadow-sm);
         }
 
         .skill-card:hover {
             transform: translateY(-15px);
-            box-shadow: var(--shadow-lg);
-            border-color: rgba(79, 172, 254, 0.3);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+            border-color: rgba(79, 209, 197, 0.3);
         }
 
         .skill-icon {
             width: 90px;
             height: 90px;
-            background: rgba(79, 172, 254, 0.1);
+            background: rgba(79, 209, 197, 0.1);
             border-radius: 50%;
             display: flex;
             align-items: center;
@@ -465,12 +455,12 @@
             font-size: 2.5rem;
             color: var(--accent);
             transition: var(--transition);
-            border: 2px solid rgba(79, 172, 254, 0.2);
+            border: 2px solid rgba(79, 209, 197, 0.2);
         }
 
         .skill-card:hover .skill-icon {
             transform: scale(1.2) rotate(15deg);
-            background: rgba(79, 172, 254, 0.2);
+            background: rgba(79, 209, 197, 0.2);
         }
 
         .skill-title {
@@ -521,19 +511,19 @@
             overflow: hidden;
             position: relative;
             transition: var(--transition);
-            box-shadow: var(--shadow-md);
-            background: white;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            background: rgba(255, 255, 255, 0.02);
             border: 1px solid var(--border);
         }
 
         .project-card:hover {
             transform: translateY(-10px);
-            box-shadow: var(--shadow-lg);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
         }
 
         .project-image {
             height: 300px;
-            background: linear-gradient(135deg, var(--bg-secondary), #e0f2fa);
+            background: linear-gradient(135deg, var(--bg-secondary), #151e2b);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -550,7 +540,7 @@
             left: -50%;
             width: 200%;
             height: 200%;
-            background: linear-gradient(45deg, transparent, rgba(79, 172, 254, 0.1), transparent);
+            background: linear-gradient(45deg, transparent, rgba(79, 209, 197, 0.1), transparent);
             transform: rotate(30deg);
             animation: shine 3s infinite;
         }
@@ -561,7 +551,7 @@
 
         .project-tech {
             display: inline-block;
-            background: rgba(79, 172, 254, 0.1);
+            background: rgba(79, 209, 197, 0.1);
             color: var(--accent);
             padding: 0.3rem 1rem;
             border-radius: 30px;
@@ -650,10 +640,10 @@
         }
 
         .timeline-content {
-            background: white;
+            background: rgba(255, 255, 255, 0.02);
             border-radius: 20px;
             padding: 2.5rem;
-            box-shadow: var(--shadow-md);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
             border: 1px solid var(--border);
             transition: var(--transition);
         }
@@ -697,7 +687,7 @@
             background: var(--accent);
             border-radius: 50%;
             z-index: 1;
-            box-shadow: 0 0 0 4px rgba(79, 172, 254, 0.3);
+            box-shadow: 0 0 0 4px rgba(79, 209, 197, 0.3);
         }
 
         .timeline-item:nth-child(odd) .timeline-marker {
@@ -711,11 +701,10 @@
         /* Services Section */
         .services-section {
             padding: 4rem 0;
-            background: rgba(255, 255, 255, 0.9);
+            background: rgba(15, 23, 32, 0.3);
             backdrop-filter: blur(10px);
             border-radius: 30px;
             margin: 4rem 0;
-            box-shadow: var(--shadow-md);
         }
 
         .services-grid {
@@ -725,7 +714,7 @@
         }
 
         .service-card {
-            background: white;
+            background: rgba(255, 255, 255, 0.02);
             border-radius: 25px;
             padding: 3rem 2.5rem;
             text-align: center;
@@ -733,19 +722,18 @@
             border: 1px solid var(--border);
             position: relative;
             overflow: hidden;
-            box-shadow: var(--shadow-sm);
         }
 
         .service-card:hover {
             transform: translateY(-15px);
-            box-shadow: var(--shadow-lg);
-            border-color: rgba(79, 172, 254, 0.3);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+            border-color: rgba(79, 209, 197, 0.3);
         }
 
         .service-icon {
             width: 90px;
             height: 90px;
-            background: rgba(79, 172, 254, 0.1);
+            background: rgba(79, 209, 197, 0.1);
             border-radius: 50%;
             display: flex;
             align-items: center;
@@ -779,11 +767,10 @@
         }
 
         .contact-info {
-            background: white;
+            background: rgba(255, 255, 255, 0.02);
             border-radius: 30px;
             padding: 3rem;
             border: 1px solid var(--border);
-            box-shadow: var(--shadow-md);
         }
 
         .contact-title {
@@ -807,7 +794,7 @@
         .contact-icon {
             width: 60px;
             height: 60px;
-            background: rgba(79, 172, 254, 0.1);
+            background: rgba(79, 209, 197, 0.1);
             border-radius: 50%;
             display: flex;
             align-items: center;
@@ -832,7 +819,7 @@
             width: 60px;
             height: 60px;
             border-radius: 50%;
-            background: rgba(255, 255, 255, 0.8);
+            background: rgba(255, 255, 255, 0.05);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -844,17 +831,16 @@
 
         .contact-social a:hover {
             background: var(--accent);
-            color: white;
+            color: #000;
             transform: translateY(-5px) scale(1.1);
-            box-shadow: var(--shadow-md);
+            box-shadow: 0 10px 25px rgba(79, 209, 197, 0.3);
         }
 
         .contact-form {
-            background: white;
+            background: rgba(255, 255, 255, 0.02);
             border-radius: 30px;
             padding: 3rem;
             border: 1px solid var(--border);
-            box-shadow: var(--shadow-md);
         }
 
         .form-group {
@@ -873,7 +859,7 @@
         .form-textarea {
             width: 100%;
             padding: 1.2rem;
-            background: rgba(240, 245, 255, 0.5);
+            background: rgba(0, 0, 0, 0.2);
             border: 1px solid var(--border);
             border-radius: 15px;
             color: var(--text);
@@ -886,7 +872,7 @@
         .form-textarea:focus {
             outline: none;
             border-color: var(--accent);
-            box-shadow: 0 0 0 4px rgba(79, 172, 254, 0.3);
+            box-shadow: 0 0 0 4px rgba(79, 209, 197, 0.3);
         }
 
         .form-textarea {
@@ -901,7 +887,7 @@
             font-size: 1.2rem;
             font-weight: 600;
             background: linear-gradient(135deg, var(--accent), var(--accent-2));
-            color: white;
+            color: #031815;
             border: none;
             cursor: pointer;
             transition: var(--transition);
@@ -911,7 +897,7 @@
 
         .submit-btn:hover {
             transform: translateY(-5px);
-            box-shadow: var(--shadow-lg);
+            box-shadow: 0 15px 35px rgba(79, 209, 197, 0.4);
         }
 
         /* Footer */
@@ -948,7 +934,7 @@
             right: 30px;
             width: 60px;
             height: 60px;
-            background: white;
+            background: rgba(11, 15, 20, 0.8);
             border-radius: 50%;
             display: flex;
             align-items: center;
@@ -956,7 +942,7 @@
             color: var(--accent);
             font-size: 1.5rem;
             text-decoration: none;
-            box-shadow: var(--shadow-md);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
             transition: var(--transition);
             z-index: 100;
             border: 1px solid var(--border);
@@ -971,9 +957,9 @@
 
         .back-to-top:hover {
             background: var(--accent);
-            color: white;
+            color: #000;
             transform: translateY(-5px);
-            box-shadow: var(--shadow-lg);
+            box-shadow: 0 15px 35px rgba(79, 209, 197, 0.4);
         }
 
         /* Animations */
@@ -1005,11 +991,11 @@
 
             0%,
             100% {
-                box-shadow: 0 0 0 0 rgba(79, 172, 254, 0.4);
+                box-shadow: 0 0 0 0 rgba(79, 209, 197, 0.4);
             }
 
             50% {
-                box-shadow: 0 0 0 10px rgba(79, 172, 254, 0);
+                box-shadow: 0 0 0 10px rgba(79, 209, 197, 0);
             }
         }
 
@@ -1186,7 +1172,7 @@
                 <a href="#experience" class="nav-link">Experience</a>
                 <a href="#contact" class="nav-link">Contact</a>
                 <button id="themeToggle" class="btn-icon" aria-label="Toggle theme">
-                    <i class="fas fa-sun"></i>
+                    <i class="fas fa-moon"></i>
                 </button>
             </div>
         </nav>
@@ -1215,8 +1201,8 @@
         <div class="hero-image">
             <div class="profile-circle">
                 <div class="profile-glow"></div>
-                <!-- مسار الصورة كما طلبت في المحادثة الأولى -->
-                <img src="img/profile.jpg" alt="Ahmed Qahtan" class="profile-image">
+                <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=700&q=80"
+                    alt="Ahmed Qahtan" class="profile-image">
             </div>
             <div class="experience-badge">
                 <span class="exp-number">2+</span>
@@ -1542,11 +1528,11 @@
         // Load saved theme
         window.addEventListener('DOMContentLoaded', () => {
             const savedTheme = localStorage.getItem('theme');
-            if (savedTheme === 'dark') {
-                document.body.classList.add('theme-dark');
-                document.body.classList.remove('theme-light');
-                icon.classList.remove('fa-sun');
-                icon.classList.add('fa-moon');
+            if (savedTheme === 'light') {
+                document.body.classList.remove('theme-dark');
+                document.body.classList.add('theme-light');
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
             }
         });
 
